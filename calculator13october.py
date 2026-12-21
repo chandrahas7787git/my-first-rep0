@@ -1,18 +1,3 @@
-#!/usr/bin/env python3
-"""
-casio_calc.py - emulator of a non-programmable Casio scientific calculator
-(fx-82 / fx-991 "ES" family behaviour).  Python 3.8+, no dependencies.
-
-Emulated behaviour
-  * 15-digit internal precision, 10-digit display, range +-9.999999999e99
-  * Casio operator priority (implicit multiplication binds tighter than x / ÷,
-    so 1/2π = 1/(2π), 6÷2(1+2) = 1;  -2^2 = -4;  2^3^2 = 2^9)
-  * DEG / RAD / GRA with exact values for multiples of 90 deg (sin 180 = 0 ...)
-  * Norm1 / Norm2 / Fix n / Sci n display modes
-  * Math ERROR / Syntax ERROR, Ans, memories A-F, M, X, Y, STO, M+, M-
-  * sin cos tan (and inverses), hyperbolics, log, ln, sqrt, cbrt, root, x!, nPr,
-    nCr, Pol, Rec, Abs, Int, Intg, Rnd, GCD, LCM, Ran#, RanInt, %, °, S<=>D, DMS
-"""
 import math
 import random
 import re
