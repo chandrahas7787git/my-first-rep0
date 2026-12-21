@@ -23,9 +23,9 @@ Python 3.8 or newer.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-python casio_calc.py
+git clone https://github.com/chandrahas7787git/my-first-rep0.git
+cd my-first-rep0
+python calculator13october.py
 ```
 
 You get an interactive prompt that shows the current angle mode:
@@ -44,7 +44,7 @@ You get an interactive prompt that shows the current angle mode:
 Run a single calculation without the prompt:
 
 ```bash
-python casio_calc.py "sqrt(2)^2"
+python calculator13october.py "sqrt(2)^2"
 ```
 
 Type `help` inside the calculator for the command list and `quit` to exit.
@@ -99,7 +99,7 @@ A line that starts with `+`, `*`, `/` or `^` automatically uses the previous ans
 ## Using it in your own code
 
 ```python
-from casio_calc import Calculator
+from calculator13october import Calculator
 
 calc = Calculator()
 print(calc.process("sin(30)"))   # '0.5'  (formatted text, as the calculator shows it)
@@ -122,5 +122,5 @@ Issues and pull requests are welcome. If you find an input where the output diff
 
 ## License
 
-MIT. Add a `LICENSE` file to the repo, or swap this line for the license you prefer.
+MIT
 
